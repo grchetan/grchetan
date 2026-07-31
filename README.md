@@ -4,8 +4,6 @@
 
 </div>
 
-
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+the+web%2C+one+line+at+a+time+%F0%9F%9A%80;React+%2B+Node.js+%2B+MongoDB+Dev;Turning+ideas+into+real+products;DSA+Grinder+%E2%80%94+Java+mode+ON+%E2%98%95;Open+to+Freelance+%26+Collabs+%F0%9F%A4%9D" />
@@ -20,7 +18,11 @@
 
 </div>
 
----
+<div align="center">
+
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
 
 ## `> whoami`
 
@@ -28,14 +30,18 @@
 const chetan = {
   name     : "Chetan Prajapat",
   role     : "Full Stack Developer & Freelancer",
-  location : "Indore, Madhya Pradesh ",
+  location : "Indore, Madhya Pradesh 🇮🇳",
   learning : ["Data Structures & Algorithms", "Java", "System Design"],
   building : "Modern, scalable & SEO-optimized web apps",
   available: true  // open to freelance & collaborations
 };
 ```
 
----
+<div align="center">
+
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
 
 ## ⚡ Tech Arsenal
 
@@ -73,7 +79,63 @@ const chetan = {
 
 </div>
 
----
+<div align="center">
+
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
+
+## 💼 Freelance Work
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/STATUS-Open_for_Freelance-22c55e?style=for-the-badge&labelColor=1e1b4b"/>
+
+*Real client projects delivered — beyond tutorials, into production.*
+
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🗂️ Freelance Work Collection</h3>
+      <p align="center">Real-world client projects built with <b>TypeScript</b>, covering multiple business use-cases and delivered end-to-end.</p>
+      <div align="center">
+        <a href="https://github.com/grchetan/frealance-work-2">
+          <img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+        <a href="https://frealance-work-2.vercel.app/">
+          <img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=vercel&logoColor=white"/>
+        </a>
+      </div>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🏋️ FitBridge</h3>
+      <p align="center">A freelance <b>fitness tracking platform</b> built for a client — workout logging, progress tracking & clean UX.</p>
+      <div align="center">
+        <a href="https://github.com/grchetan/fitbridge">
+          <img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+        <a href="https://grchetan.github.io/fitbridge/">
+          <img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=vercel&logoColor=white"/>
+        </a>
+      </div>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+**Need a website or web app built? I'm open for freelance work 🤝**
+[![Hire Me](https://img.shields.io/badge/📧_Let's_Talk-contact.chetanprajapat@gmail.com-22c55e?style=for-the-badge&labelColor=1e1b4b)](mailto:contact.chetanprajapat@gmail.com)
+
+</div>
+
+<div align="center">
+
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
 
 ## 🛠️ Projects
 
@@ -86,18 +148,20 @@ const chetan = {
 | 3 | **[Question Paper Vault](https://github.com/grchetan/question-paper-vault)** | Modern PYQ platform built with React + Firebase + Supabase | [↗](https://question-paper-vault.vercel.app/) |
 | 4 | **[Time Vault](https://github.com/grchetan/time-vault)** | AES-256 encrypted password locker behind a timer (React + Firebase) | [↗](https://time-vault-nine.vercel.app/) |
 | 5 | **[WorkDesk](https://github.com/grchetan/workdesk)** | All-in-one productivity dashboard — tasks, notes & quick links | [↗](https://workdesk-tau.vercel.app/) |
-| 6 | **[Freelance Work](https://github.com/grchetan/frealance-work-2)** | Real-world client projects built with TypeScript | [↗](https://frealance-work-2.vercel.app/) |
-| 7 | **[SiteReadyPro](https://github.com/grchetan/sitereadypro)** | Business website template | [↗](https://sitereadypro.vercel.app/) |
-| 8 | **[Travel Itinerary Generator](https://grchetan.github.io/Travel-Itinerary-Generator/)** | AI-powered trip planner | [↗](https://grchetan.github.io/Travel-Itinerary-Generator/) |
-| 9 | **[Bhagavad Gita App](https://grchetan.github.io/bhagwat-gita/)** | Spiritual web app with all 18 chapters & Sanskrit shlokas | [↗](https://grchetan.github.io/bhagwat-gita/) |
-| 10 | **[FitBridge](https://github.com/grchetan/fitbridge)** | Freelance fitness tracking platform | [↗](https://grchetan.github.io/fitbridge/) |
-| 11 | **[Weather App](https://grchetan.github.io/weather-app/)** | Real-time weather using API | [↗](https://grchetan.github.io/weather-app/) |
-| 12 | **[ROG Asus Clone](https://grchetan.github.io/Rog-Asus/)** | High-fidelity frontend clone | [↗](https://grchetan.github.io/Rog-Asus/) |
-| 13 | **[Pixora](https://grchetan.github.io/Pixora/)** | Sleek image/visual platform built with HTML + CSS + JS | [↗](https://grchetan.github.io/Pixora/) |
-| 14 | **[UdharBook](https://github.com/grchetan/udharbook)** | Personal lending tracker — apna udha track karo asaani se | — |
-| 15 | **[ResumeXpert](https://github.com/grchetan/resumexpert)** | AI-powered resume analyzer & builder (Python) | — |
+| 6 | **[SiteReadyPro](https://github.com/grchetan/sitereadypro)** | Business website template | [↗](https://sitereadypro.vercel.app/) |
+| 7 | **[Travel Itinerary Generator](https://grchetan.github.io/Travel-Itinerary-Generator/)** | AI-powered trip planner | [↗](https://grchetan.github.io/Travel-Itinerary-Generator/) |
+| 8 | **[Bhagavad Gita App](https://grchetan.github.io/bhagwat-gita/)** | Spiritual web app with all 18 chapters & Sanskrit shlokas | [↗](https://grchetan.github.io/bhagwat-gita/) |
+| 9 | **[Weather App](https://grchetan.github.io/weather-app/)** | Real-time weather using API | [↗](https://grchetan.github.io/weather-app/) |
+| 10 | **[ROG Asus Clone](https://grchetan.github.io/Rog-Asus/)** | High-fidelity frontend clone | [↗](https://grchetan.github.io/Rog-Asus/) |
+| 11 | **[Pixora](https://grchetan.github.io/Pixora/)** | Sleek image/visual platform built with HTML + CSS + JS | [↗](https://grchetan.github.io/Pixora/) |
+| 12 | **[UdharBook](https://github.com/grchetan/udharbook)** | Personal lending tracker — apna udhar track karo asaani se | — |
+| 13 | **[ResumeXpert](https://github.com/grchetan/resumexpert)** | AI-powered resume analyzer & builder (Python) | — |
 
----
+<div align="center">
+
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
 
 ## 🏆 Achievements
 
@@ -111,7 +175,11 @@ const chetan = {
 
 Competed in technical events that tested creativity, problem-solving, and quick thinking under pressure.
 
----
+<div align="center">
+
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
 
 ## 🧩 LeetCode Stats
 
@@ -132,25 +200,38 @@ Competed in technical events that tested creativity, problem-solving, and quick 
 
 </div>
 
----
+<div align="center">
+
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
+
 ## 📊 GitHub Stats
+
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=grchetan&theme=tokyonight&border_radius=12&hide_border=true&background=0D1117&stroke=7c3aed&ring=a78bfa&fire=ff6b6b&currStreakNum=ffffff&sideNums=a78bfa&currStreakLabel=a78bfa&sideLabels=7c3aed&dates=888888" height="170"/>
 </div>
+
 <div align="center">
 <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=grchetan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&rank_icon=github" height="165"/>
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=grchetan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&text_color=ffffff&langs_count=6" height="165"/>
 </div>
 
+<div align="center">
 
----
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
 
 ## 📈 Contribution Graph
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=grchetan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=a78bfa&line=7c3aed&point=ff6b6b&area=true&area_color=a78bfa"/>
 
+<div align="center">
 
----
+━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
+
+</div>
 
 ## 🔗 Connect with Me
 
@@ -184,8 +265,6 @@ Competed in technical events that tested creativity, problem-solving, and quick 
     </td>
   </tr>
 </table>
-
----
 
 <div align="center">
 
