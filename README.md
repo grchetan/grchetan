@@ -178,21 +178,7 @@ const chetan = {
 
 <br/>
 
-## 📈 GitHub Activity
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=grchetan&theme=radical&no-frame=true&no-bg=true&row=1&column=4&margin-w=12" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=grchetan&theme=tokyonight&border_radius=12&hide_border=true&background=0D1117&stroke=a855f7&ring=fbbf24&fire=e94057&currStreakNum=ffffff&sideNums=e0aaff&currStreakLabel=fbbf24&sideLabels=a855f7&dates=888888" height="170"/>
-
-</div>
-
-<br/>
-
-<a name="contact"></a>
 
 ## 🔗 Connect with Me
 
