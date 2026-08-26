@@ -14,7 +14,7 @@
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-grchetan.github.io-7c3aed?style=for-the-badge&labelColor=1e1b4b)](https://grchetan.github.io)
 [![Email](https://img.shields.io/badge/📧_Email-contact.chetanprajapat-7c3aed?style=for-the-badge&labelColor=1e1b4b)](mailto:contact.chetanprajapat@gmail.com)
-[![FANS](https://komarev.com/ghpvc/?username=grchetan&style=for-the-badge&color=7c3aed&label=FANS)](https://.com/grchetan)
+[![Profile Views](https://komarev.com/ghpvc/?username=grchetan&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/grchetan)
 
 </div>
 
@@ -154,7 +154,7 @@ const chetan = {
 | 9 | **[Weather App](https://grchetan.github.io/weather-app/)** | Real-time weather using API | [↗](https://grchetan.github.io/weather-app/) |
 | 10 | **[ROG Asus Clone](https://grchetan.github.io/Rog-Asus/)** | High-fidelity frontend clone | [↗](https://grchetan.github.io/Rog-Asus/) |
 | 11 | **[Pixora](https://grchetan.github.io/Pixora/)** | Sleek image/visual platform built with HTML + CSS + JS | [↗](https://grchetan.github.io/Pixora/) |
-| 12 | **[UdharBook](https://github.com/grchetan/udharbook)** | Personal lending tracker — apna udhar track karo asaani se | — |
+| 12 | **[UdharBook](https://github.com/grchetan/udharbook)** | Personal lending tracker to easily manage IOUs and money lent to friends & family | — |
 | 13 | **[ResumeXpert](https://github.com/grchetan/resumexpert)** | AI-powered resume analyzer & builder (Python) | — |
 
 <div align="center">
@@ -206,26 +206,11 @@ Competed in technical events that tested creativity, problem-solving, and quick 
 
 </div>
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=grchetan&theme=tokyonight&border_radius=12&hide_border=true&background=0D1117&stroke=7c3aed&ring=a78bfa&fire=ff6b6b&currStreakNum=ffffff&sideNums=a78bfa&currStreakLabel=a78bfa&sideLabels=7c3aed&dates=888888" height="170"/>
 </div>
-
-<div align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=grchetan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&rank_icon=github" height="165"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=grchetan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&text_color=ffffff&langs_count=6" height="165"/>
-</div>
-
-<div align="center">
-
-━━━━━━━━  ⋆⋅☆⋅⋆  ━━━━━━━━
-
-</div>
-
-## 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=grchetan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=a78bfa&line=7c3aed&point=ff6b6b&area=true&area_color=a78bfa"/>
 
 <div align="center">
 
