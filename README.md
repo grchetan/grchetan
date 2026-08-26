@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:1e1b4b,100:e94057&height=280&section=header&text=Chetan%20Prajapat&fontSize=65&fontColor=fbbf24&animation=fadeIn&fontAlignY=45&desc=Full%20Stack%20Developer%20%7C%20BCA%20Student%20%7C%20Freelancer&descSize=18&descAlignY=65&descColor=e0aaff"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:1e1b4b,100:e94057&height=280&section=header&text=Chetan%20Prajapat&fontSize=65&fontColor=fbbf24&animation=fadeIn&fontAlignY=45&desc=Full%20Stack%20Developer%20%7C%20BCA%20%7C%20Freelancer&descSize=18&descAlignY=65&descColor=e0aaff"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1200&color=FBBF24&center=true&vCenter=true&width=700&lines=Building+the+web%2C+one+line+at+a+time+%F0%9F%9A%80;React+%2B+Node.js+%2B+MongoDB+Dev;Turning+ideas+into+real+products;DSA+Grinder+%E2%80%94+Java+mode+ON+%E2%98%95;Open+to+Freelance+%26+Collabs+%F0%9F%A4%9D" />
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-grchetan.github.io-a855f7?style=for-the-badge&labelColor=1e1b4b)](https://grchetan.github.io)
-[![Email](https://img.shields.io/badge/📧_Email-contact.chetanprajapat-a855f7?style=for-the-badge&labelColor=1e1b4b)](mailto:contact.chetanprajapat@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=grchetan&style=for-the-badge&color=a855f7&label=PROFILE+VIEWS)](https://github.com/grchetan)
-
 <br/>
+
+`📍 Indore, India`&nbsp;&nbsp;·&nbsp;&nbsp;`🎓 BCA`&nbsp;&nbsp;·&nbsp;&nbsp;`💻 Full Stack Developer`&nbsp;&nbsp;·&nbsp;&nbsp;`🟢 Open to Freelance`
+
+<br/><br/>
 
 [![About](https://img.shields.io/badge/About-1e1b4b?style=flat-square)](#about)
 [![Stack](https://img.shields.io/badge/Stack-1e1b4b?style=flat-square)](#stack)
@@ -124,30 +124,190 @@ const chetan = {
 
 > Things I've actually built — not just tutorials.
 
-| Project | Type | What it does | Live |
-|---|---|---|---|
-| **[My Portfolio](https://github.com/grchetan/My-Portfolio)** | Portfolio | Personal dev portfolio — skills, projects & contact | [↗](https://grchetan.github.io/My-Portfolio/) |
-| **[Nexus](https://github.com/grchetan/nexus)** | Full Stack | LinkedIn-style social app — React, Node, MongoDB, JWT | [↗](https://nexus-kappa-wine.vercel.app/) |
-| **[Question Paper Vault](https://github.com/grchetan/question-paper-vault)** | Full Stack | PYQ platform — React, Firebase & Supabase | [↗](https://question-paper-vault.vercel.app/) |
-| **[Time Vault](https://github.com/grchetan/time-vault)** | Security | AES-256 encrypted password locker behind a timer | [↗](https://time-vault-nine.vercel.app/) |
-| **[WorkDesk](https://github.com/grchetan/workdesk)** | Dashboard | Productivity dashboard — tasks, notes & quick links | [↗](https://workdesk-tau.vercel.app/) |
-| **[SiteReadyPro](https://github.com/grchetan/sitereadypro)** | Template | Business website template | [↗](https://sitereadypro.vercel.app/) |
-| **[Travel Itinerary Generator](https://grchetan.github.io/Travel-Itinerary-Generator/)** | AI Tool | AI-powered trip planner | [↗](https://grchetan.github.io/Travel-Itinerary-Generator/) |
-| **[Bhagavad Gita App](https://grchetan.github.io/bhagwat-gita/)** | Web App | All 18 chapters with Sanskrit shlokas | [↗](https://grchetan.github.io/bhagwat-gita/) |
-| **[Weather App](https://grchetan.github.io/weather-app/)** | API Tool | Real-time weather using a public API | [↗](https://grchetan.github.io/weather-app/) |
-| **[ROG Asus Clone](https://grchetan.github.io/Rog-Asus/)** | Frontend | High-fidelity frontend clone | [↗](https://grchetan.github.io/Rog-Asus/) |
-| **[Pixora](https://grchetan.github.io/Pixora/)** | Frontend | Image/visual showcase platform | [↗](https://grchetan.github.io/Pixora/) |
-| **[UdharBook](https://github.com/grchetan/udharbook)** | Utility | Personal lending tracker to manage IOUs with friends & family | — |
-| **[ResumeXpert](https://github.com/grchetan/resumexpert)** | AI Tool | AI-powered resume analyzer & builder (Python) | — |
+<table>
+<tr>
+
+<td width="33%" valign="top">
+
+**[My Portfolio](https://github.com/grchetan/My-Portfolio)**
+
+![Portfolio](https://img.shields.io/badge/-Portfolio-a855f7?style=flat-square)
+
+Personal dev portfolio site.
+
+[Live ↗](https://grchetan.github.io/My-Portfolio/)
+</td>
+
+<td width="33%" valign="top">
+
+**[Nexus](https://github.com/grchetan/nexus)**
+
+![Full Stack](https://img.shields.io/badge/-Full_Stack-a855f7?style=flat-square)
+
+LinkedIn-style social app — React, Node, MongoDB, JWT.
+
+[Live ↗](https://nexus-kappa-wine.vercel.app/)
+</td>
+
+<td width="33%" valign="top">
+
+**[Question Paper Vault](https://github.com/grchetan/question-paper-vault)**
+
+![Full Stack](https://img.shields.io/badge/-Full_Stack-a855f7?style=flat-square)
+
+Modern PYQ platform — React, Firebase, Supabase.
+
+[Live ↗](https://question-paper-vault.vercel.app/)
+</td>
+
+</tr>
+<tr>
+
+<td width="33%" valign="top">
+
+**[Time Vault](https://github.com/grchetan/time-vault)**
+
+![Security](https://img.shields.io/badge/-Security-a855f7?style=flat-square)
+
+AES-256 encrypted password locker behind a timer.
+
+[Live ↗](https://time-vault-nine.vercel.app/)
+</td>
+
+<td width="33%" valign="top">
+
+**[WorkDesk](https://github.com/grchetan/workdesk)**
+
+![Dashboard](https://img.shields.io/badge/-Dashboard-a855f7?style=flat-square)
+
+Productivity dashboard — tasks, notes & quick links.
+
+[Live ↗](https://workdesk-tau.vercel.app/)
+</td>
+
+<td width="33%" valign="top">
+
+**[SiteReadyPro](https://github.com/grchetan/sitereadypro)**
+
+![Template](https://img.shields.io/badge/-Template-a855f7?style=flat-square)
+
+Business website template.
+
+[Live ↗](https://sitereadypro.vercel.app/)
+</td>
+
+</tr>
+<tr>
+
+<td width="33%" valign="top">
+
+**[Travel Itinerary Generator](https://grchetan.github.io/Travel-Itinerary-Generator/)**
+
+![AI Tool](https://img.shields.io/badge/-AI_Tool-a855f7?style=flat-square)
+
+AI-powered trip planner.
+
+[Live ↗](https://grchetan.github.io/Travel-Itinerary-Generator/)
+</td>
+
+<td width="33%" valign="top">
+
+**[Bhagavad Gita App](https://grchetan.github.io/bhagwat-gita/)**
+
+![Web App](https://img.shields.io/badge/-Web_App-a855f7?style=flat-square)
+
+All 18 chapters with Sanskrit shlokas.
+
+[Live ↗](https://grchetan.github.io/bhagwat-gita/)
+</td>
+
+<td width="33%" valign="top">
+
+**[Weather App](https://grchetan.github.io/weather-app/)**
+
+![API Tool](https://img.shields.io/badge/-API_Tool-a855f7?style=flat-square)
+
+Real-time weather using a public API.
+
+[Live ↗](https://grchetan.github.io/weather-app/)
+</td>
+
+</tr>
+<tr>
+
+<td width="33%" valign="top">
+
+**[ROG Asus Clone](https://grchetan.github.io/Rog-Asus/)**
+
+![Frontend](https://img.shields.io/badge/-Frontend-a855f7?style=flat-square)
+
+High-fidelity frontend clone.
+
+[Live ↗](https://grchetan.github.io/Rog-Asus/)
+</td>
+
+<td width="33%" valign="top">
+
+**[Pixora](https://grchetan.github.io/Pixora/)**
+
+![Frontend](https://img.shields.io/badge/-Frontend-a855f7?style=flat-square)
+
+Sleek image/visual showcase platform.
+
+[Live ↗](https://grchetan.github.io/Pixora/)
+</td>
+
+<td width="33%" valign="top">
+
+**[UdharBook](https://github.com/grchetan/udharbook)**
+
+![Utility](https://img.shields.io/badge/-Utility-a855f7?style=flat-square)
+
+Personal lending tracker to manage IOUs with friends & family.
+</td>
+
+</tr>
+<tr>
+
+<td width="33%" valign="top">
+
+**[ResumeXpert](https://github.com/grchetan/resumexpert)**
+
+![AI Tool](https://img.shields.io/badge/-AI_Tool-a855f7?style=flat-square)
+
+AI-powered resume analyzer & builder (Python).
+</td>
+
+<td width="33%"></td>
+<td width="33%"></td>
+
+</tr>
+</table>
 
 <br/>
 
 ## 🏆 Achievements
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
 
-![2nd Prize](https://img.shields.io/badge/🥈_2nd_Prize-Tech_Meme_Competition_·_Sunstone-a855f7?style=for-the-badge&labelColor=1e1b4b)
-![3rd Position](https://img.shields.io/badge/🥉_3rd_Position-Tech_Treasure_Hunt_·_Sunstone-fbbf24?style=for-the-badge&labelColor=1e1b4b)
+🥈 **2nd Prize**
+Tech Meme Competition
+*Sunstone Tech Club*
+
+</td>
+<td width="50%" valign="top" align="center">
+
+🥉 **3rd Position**
+Tech Treasure Hunt
+*Sunstone*
+
+</td>
+</tr>
+</table>
+
+<div align="center">
 
 *Competed in technical events that tested creativity, problem-solving, and quick thinking under pressure.*
 
@@ -178,17 +338,35 @@ const chetan = {
 
 <br/>
 
+## 📈 GitHub Activity
 
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=grchetan&theme=radical&no-frame=true&no-bg=true&row=1&column=4&margin-w=12" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=grchetan&theme=tokyonight&border_radius=12&hide_border=true&background=0D1117&stroke=a855f7&ring=fbbf24&fire=e94057&currStreakNum=ffffff&sideNums=e0aaff&currStreakLabel=fbbf24&sideLabels=a855f7&dates=888888" height="170"/>
+
+</div>
+
+<br/>
+
+<a name="contact"></a>
 
 ## 🔗 Connect with Me
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-1e1b4b?style=flat-square&logo=googlechrome&logoColor=fbbf24)](https://grchetan.github.io)
 [![Email](https://img.shields.io/badge/Email-1e1b4b?style=flat-square&logo=gmail&logoColor=fbbf24)](mailto:contact.chetanprajapat@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1e1b4b?style=flat-square&logo=linkedin&logoColor=fbbf24)](https://www.linkedin.com/in/chetan-prajapat-58350b285/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-1e1b4b?style=flat-square&logo=leetcode&logoColor=fbbf24)](https://leetcode.com/u/chetanprajapat07/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1e1b4b?style=flat-square&logo=googlechrome&logoColor=fbbf24)](https://grchetan.github.io)
 [![Instagram](https://img.shields.io/badge/Instagram-1e1b4b?style=flat-square&logo=instagram&logoColor=fbbf24)](https://instagram.com/chetanprajapat_)
+
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=grchetan&style=flat-square&color=a855f7&label=Profile+Views)](https://github.com/grchetan)
 
 <br/>
 
